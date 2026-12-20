@@ -1,6 +1,6 @@
 **Bab 2: Lanyard**
 
-Dua bulan sebelumnya, Bayu menerima sebuah lanyard yang kelak lebih sering ia ingat daripada acara yang membagikannya.
+Menjelang akhir November, Bayu menerima sebuah lanyard yang kelak lebih sering ia ingat daripada acara yang membagikannya.
 
 Gathering akhir tahun PT Lintas Nusa Digital berlangsung di sebuah ruang acara yang disewa perusahaan. Musik diputar cukup keras untuk membuat percakapan harus diulang, tetapi tidak cukup keras untuk menutupi suara orang-orang yang tertawa di dekat meja makanan. Beberapa pegawai sudah melepas sepatu formal mereka. Yang lain sibuk berfoto dengan latar dekorasi perusahaan.
 
