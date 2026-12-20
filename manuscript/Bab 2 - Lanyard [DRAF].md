@@ -1,8 +1,8 @@
 **Bab 2: Lanyard**
 
-Menjelang akhir November, Bayu menerima sebuah lanyard yang kelak lebih sering ia ingat daripada acara yang membagikannya.
+Belakangan, Dimas mengingatkan Bayu bahwa lanyard yang ia pakai di gathering akhir tahun dicetak dari alias email kantor. Bayu masih ingat kartu itu, meski saat menerimanya ia tidak menganggapnya penting.
 
-Gathering akhir tahun PT Lintas Nusa Digital berlangsung di sebuah ruang acara yang disewa perusahaan. Musik diputar cukup keras untuk membuat percakapan harus diulang, tetapi tidak cukup keras untuk menutupi suara orang-orang yang tertawa di dekat meja makanan. Beberapa pegawai sudah melepas sepatu formal mereka. Yang lain sibuk berfoto dengan latar dekorasi perusahaan.
+Gathering akhir tahun PT Lintas Nusa Digital berlangsung di sebuah ruang acara yang disewa perusahaan pada akhir November. Musik diputar cukup keras untuk membuat percakapan harus diulang, tetapi tidak cukup keras untuk menutupi suara orang-orang yang tertawa di dekat meja makanan. Beberapa pegawai sudah melepas sepatu formal mereka. Yang lain sibuk berfoto dengan latar dekorasi perusahaan.
 
 Bayu berdiri di dekat meja registrasi saat Mbak Santi menyerahkan sebuah lanyard kepadanya.
 
@@ -50,7 +50,15 @@ Dimas menahan senyum.
 
 Bayu menatapnya beberapa detik. Dimas mengangkat kedua tangan, menyerah sebelum dituduh mengejek. Lalu ia menyeruput minumannya dan mengajak Bayu bergabung dengan pegawai lain.
 
-Sepanjang acara, Bayu beberapa kali menarik lanyard itu agar posisinya tidak miring. Ia sempat berfoto bersama tim pengadaan, ikut tepuk tangan saat direktur memberi sambutan, lalu duduk di meja yang sama dengan Dimas. Tidak ada kejadian istimewa. Tidak ada pengumuman besar. Tidak ada orang yang mempermasalahkan tulisan di dadanya.
+Sepanjang acara, Bayu beberapa kali menarik lanyard itu agar posisinya tidak miring. Ketika panitia meminta tim pengadaan berkumpul untuk foto, ia sempat membalik kartu agar tulisannya menghadap ke dalam. Namun, tali itu berputar lagi saat ia berdiri merapat dengan rekan-rekannya.
+
+Dimas melihat gerakannya. “Mau dilepas?”
+
+“Nanti hilang,” jawab Bayu.
+
+Jawaban itu terdengar masuk akal, meski ia sendiri tidak yakin. Kamera menghitung mundur. Bayu tersenyum kecil dan berusaha tidak melihat tulisan di dadanya.
+
+Setelah foto selesai, ia ikut tepuk tangan saat direktur memberi sambutan, lalu duduk di meja yang sama dengan Dimas. Tidak ada kejadian istimewa. Tidak ada pengumuman besar. Tidak ada orang yang mempermasalahkan tulisan di dadanya.
 
 Ketika acara berakhir, Bayu melepas lanyard dan memasukkannya ke tas. Ia berniat membuangnya begitu sampai di kos. Tali itu bukan barang penting, dan kartu namanya pun sudah tidak diperlukan.
 
@@ -58,5 +66,5 @@ Namun, saat sampai di rumah, ia justru menyimpannya di laci bersama beberapa kar
 
 Bagi Bayu, BA TANG hanya alias email yang dicetak terlalu besar, sebuah singkatan aneh yang sudah lama ia gunakan tanpa masalah.
 
-Ia belum tahu bahwa dua potongan nama itu akan diingat orang lain.
+Saat itu, Bayu belum tahu bahwa dua potongan nama itu akan diingat orang lain.
 
