@@ -1,6 +1,6 @@
 **Bab 3: Bau Bawang**
 
-Malam itu baru mendapat arti lain bagi Bayu setelah Dimas menceritakan bagian yang tidak ia lihat. Saat kejadian, Bayu hanya mengingat makan malam beberapa hari setelah gathering, kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
+Malam makan ramen pada awal Desember itu baru mendapat arti lain bagi Bayu setelah Dimas menceritakan bagian yang tidak ia lihat. Saat kejadian, Bayu hanya mengingat makan malam beberapa hari setelah gathering, kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
 
 Malam itu, mereka memilih kedai ramen tidak jauh dari kantor. Tempatnya kecil, dengan meja kayu yang berdekatan dan dapur terbuka di belakang kasir. Uap dari panci kuah membuat kaca depan sedikit berembun. Bayu duduk berhadapan dengan Dimas, sementara dua rekan dari bagian lain mengisi kursi di sisi meja.
 
@@ -32,6 +32,6 @@ Tidak ada satu orang yang bisa disebut sebagai pencetusnya. Julukan itu terbentu
 
 Dimas tidak ikut menambahkan lelucon itu. Ia meminta rekan-rekan mereka agar tidak menyebut julukan tersebut langsung kepada Bayu. Namun, celetukan itu telanjur menyebar melalui grup WhatsApp **Ngopi Lantai 12**.
 
-Pada awal Desember, Dimas mendengar julukan itu lagi. Ia tahu Bayu akan malu jika mendengarnya, jadi ia memilih diam. Ia bahkan sempat mengajukan permintaan kepada bagian IT untuk mengganti alias email Bayu. Permintaan itu ditolak karena sistem lama masih digunakan dan baru akan diganti pada Juli.
+Beberapa hari kemudian, Dimas mendengar julukan itu lagi di grup tersebut. Ia tahu Bayu akan malu jika mendengarnya, jadi ia memilih diam. Ia bahkan sempat mengajukan permintaan kepada bagian IT untuk mengganti alias email Bayu. Permintaan itu ditolak karena sistem lama masih digunakan dan baru akan diganti pada Juli.
 
 Semua itu baru diketahui Bayu ketika Dimas akhirnya menceritakannya. Pada malam ramen tersebut, Bayu pulang dengan satu masalah kecil: bau bawang yang menempel di kemejanya. Ia belum tahu masalah kecil itu akan mendapat nama yang jauh lebih sulit dihilangkan.
