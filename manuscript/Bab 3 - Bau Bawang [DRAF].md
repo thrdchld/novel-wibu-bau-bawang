@@ -16,7 +16,7 @@ Di tengah makan, Bayu mengambil bawang putih cincang dari wadah kecil di meja. I
 
 Bayu hanya tertawa kecil. Ia sudah telanjur mengaduk bawang putih itu ke dalam kuah.
 
-Setelah makan, mereka berjalan keluar bersama. Bayu merasa kemejanya menyimpan aroma dapur, tetapi tidak menganggapnya sebagai masalah. Ia hanya berharap baunya hilang sebelum sampai rumah. Dimas sempat menawarkan untuk mampir membeli minuman, tetapi Bayu menolak karena ingin segera pulang.
+Setelah makan, Bayu mengusap mulut dengan tisu dan memeriksa jam. Ia pamit lebih dulu karena ingin segera pulang. Dimas masih ingin mengobrol sebentar dengan dua rekan tadi, jadi Bayu meninggalkannya di kedai. Dalam perjalanan pulang, Bayu merasa kemejanya menyimpan aroma dapur. Ia hanya berharap baunya hilang sebelum sampai rumah.
 
 Itulah bagian yang benar-benar diingat Bayu.
 
