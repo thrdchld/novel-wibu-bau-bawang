@@ -20,7 +20,9 @@ Bayu tidak mengangkat kepala. Kantor itu punya banyak pegawai, dan ia bukan satu
 
 Tidak banyak ruang untuk salah paham.
 
-“Katanya begitu,” ujar orang pertama. “Aku baru dengar juga. Lucu, sih.”
+Pantulan mereka terlihat samar di dinding logam. Keduanya tidak sedang menatapnya. Salah satu sibuk dengan ponsel, sementara yang lain menekan tombol jam tangannya. Mereka bahkan tidak terlihat sedang berusaha menyembunyikan percakapan. Barangkali justru itu yang membuat Bayu semakin sulit berpura-pura tidak mendengar.
+
+“Katanya begitu,” ujar pria pertama. “Aku baru dengar juga. Lucu, sih.”
 
 Jari Bayu menekan sisi kardus sampai terasa sedikit sakit. Ia ingin berbalik dan bertanya dari mana mereka mendapat julukan itu. Ia juga ingin mengatakan bahwa julukan tersebut sama sekali tidak lucu. Sayangnya, kedua tangannya penuh dan keberaniannya tidak sedang berada di tempat yang bisa dijangkau.
 

@@ -2,8 +2,8 @@
 
 **Penulis:** Komitan Kiyan  
 **Genre:** MetroPop — komedi kantor, romansa ringan, slice of life, pencarian jati diri  
-**POV:** Orang ketiga terbatas (Bayu) untuk bab utama; POV/format khusus untuk bab sisipan sesuai Story Bible  
-**Status:** Bab 1 berstatus DRAF — belum ada bab yang disetujui
+**POV:** Orang pertama (Bayu) untuk bab utama; POV khusus untuk bab sisipan sesuai Story Bible  
+**Status:** Siap ditulis — Bab 1 belum dimulai
 
 Repo ini adalah ruang kerja novel **Wibu Bau Batang**. Nama repository `novel-wibu-bau-bawang` hanya slug GitHub; judul kanon cerita tetap **Wibu Bau Batang**.
 

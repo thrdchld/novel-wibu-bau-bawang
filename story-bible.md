@@ -555,7 +555,7 @@ Detail kecil yang tidak tercantum diputuskan oleh penulis AI sesuai aturan di ba
 
 ## Lampiran A — Peta Keputusan Wibu **[FINAL]**
 
-Setiap baris: situasi → referensi dan "aturan" yang ditarik Bayu → tindakan dan hasil awkward → contoh penjelasan selipan (tulis ulang dengan suara Bayu). Semua referensi diparafrase.
+Setiap baris: situasi → referensi dan "aturan" yang ditarik Bayu → tindakan dan hasil awkward → contoh penjelasan selipan (tulis ulang dalam narasi orang ketiga yang tetap dekat dengan cara pikir Bayu). Semua referensi diparafrase.
 
 | # | Situasi / keputusan | Referensi & "aturan" | Tindakan & hasil awkward | Contoh penjelasan selipan | Bab |
 |---|---|---|---|---|---|
@@ -600,7 +600,7 @@ Aturan pakai: gunakan referensi yang tercantum pada bab yang bersangkutan. Janga
 
 ## Lampiran C — Glosarium Perwibuan Modern untuk Awam **[FINAL]**
 
-Kolom "Penjelasan awam" adalah contoh gaya satu kalimat. Tulis ulang dengan suara Bayu. Gunakan satu atau dua per adegan.
+Kolom "Penjelasan awam" adalah contoh gaya satu kalimat. Tulis ulang dengan narasi orang ketiga terbatas yang tetap dekat dengan cara pikir Bayu. Gunakan satu atau dua per adegan.
 
 ### Istilah budaya penggemar
 | Istilah | Penjelasan awam (contoh) | Dipakai untuk |

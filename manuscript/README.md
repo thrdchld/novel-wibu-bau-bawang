@@ -22,7 +22,7 @@ Gunakan penanda status:
 
 1. Pertahankan satu file yang sama selama penulisan dan audit; jangan membuat salinan terpisah untuk setiap tahap.
 2. Bab utama ditulis berurutan Bab 1–120. Bab sisipan S1–S14 wajib ditulis pada posisi yang ditentukan di Lampiran D, bukan dikumpulkan di akhir.
-3. Bab utama memakai POV orang ketiga terbatas dengan Bayu sebagai pusat fokalisasi dan bentuk waktu lampau. Narator bukan Bayu; jangan memakai "aku" sebagai suara pencerita atau berpindah ke pikiran tokoh lain dalam adegan yang sama. POV/format bab sisipan mengikuti aturan khusus di Story Bible.
+3. Bab utama memakai POV orang pertama Bayu. POV bab sisipan mengikuti aturan khusus di Story Bible.
 4. Bab utama dan sisipan menjalani prosedur draf, tiga audit, validasi regresi, dan persetujuan yang sama.
 5. Ubah penanda status pada nama file ketika status berubah. Jangan menimpa atau mengubah bab berstatus `[DISETUJUI]` tanpa izin penulis.
 6. File bab hanya berisi naskah cerita. Jangan masukkan prompt, laporan audit, atau catatan kerja.
