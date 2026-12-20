@@ -3,7 +3,7 @@
 **Penulis:** Komitan Kiyan  
 **Genre:** MetroPop — komedi kantor, romansa ringan, slice of life, pencarian jati diri  
 **POV:** Orang ketiga terbatas (Bayu) untuk bab utama; POV/format khusus untuk bab sisipan sesuai Story Bible  
-**Status:** Bab 1 berstatus DRAF — belum ada bab yang disetujui
+**Status:** Bab 1 disetujui; Bab 2 masih DRAF
 
 Repo ini adalah ruang kerja novel **Wibu Bau Batang**. Nama repository `novel-wibu-bau-bawang` hanya slug GitHub; judul kanon cerita tetap **Wibu Bau Batang**.
 
@@ -21,7 +21,7 @@ Repo ini adalah ruang kerja novel **Wibu Bau Batang**. Nama repository `novel-wi
 
 - `AI_INSTRUCTIONS.md`: aturan kerja AI dan prosedur tiga lapis audit, termasuk aturan khusus proyek.
 - `story-bible.md`: Story Bible utama, rancangan cerita, karakter, arc, kanon, gaya, dan Lampiran A–E.
-- `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui. Saat ini belum ada bab yang disetujui.
+- `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui. Bab 1 — Figuran telah disetujui.
 - `revision-notes.md`: koreksi dan preferensi editorial lintas bab.
 - `manuscript/`: naskah bab utama dan bab sisipan, satu file per bab.
 - `docs/TEMPLATE_GUIDE.md`: panduan template induk; bukan sumber kanon cerita.
