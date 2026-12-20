@@ -4,7 +4,7 @@ Senin pagi di bulan Januari selalu punya cara sendiri untuk membuat orang merasa
 
 Bagi sebagian orang, mungkin karena harus kembali bekerja setelah akhir pekan. Bagi yang lain, karena macet, antrean kopi, atau pesan dari atasan yang masuk sebelum jam kerja. Bagiku, masalahnya lebih sederhana: aku harus membawa satu rim kertas fotokopi dari ruang persediaan ke lantai dua belas, sementara tali tas selempangku terus melorot.
 
-Pekerjaan itu sebenarnya tidak berat. Kertasnya juga tidak terlalu banyak. Hanya saja, aku sudah membawa laptop, botol minum, dan bekal makan siang. Menenteng satu rim kertas membuat kedua tanganku penuh.
+Satu rim kertas bukan beban yang mustahil dibawa. Masalahnya, aku juga sudah membawa laptop, botol minum, dan bekal makan siang. Kedua tanganku jadi penuh.
 
 Aku menekan tombol lift dengan siku.
 
@@ -44,7 +44,7 @@ Aku menatap angka digital di atas pintu lift. Angkanya berubah satu per satu, se
 
 Rasanya aneh mendengar namamu disebut oleh orang yang bahkan tidak tahu namamu.
 
-Aku ingin berbalik dan bertanya siapa yang mereka maksud. Aku juga ingin mengatakan bahwa julukan itu tidak lucu. Namun, kedua tanganku masih penuh kertas fotokopi, dan keberanianku sepertinya tertinggal di suatu tempat sebelum berangkat kerja.
+Aku ingin berbalik dan bertanya dari mana mereka mendapat julukan itu. Aku juga ingin mengatakan bahwa julukan tersebut sama sekali tidak lucu. Namun, aku hanya berdiri mematung sambil memeluk kardus kertas.
 
 “Lantai dua belas,” suara mesin lift mengumumkan.
 
@@ -74,7 +74,7 @@ Aku menoleh. Seorang staf yang duduk di meja dekat pintu menyapaku tanpa mengali
 
 Hanya itu. Sapaan singkat, lalu ia kembali bekerja.
 
-Aku membuka tali tas, mengeluarkan botol minum, dan duduk. Kursiku masih berada di baris yang sama, di antara lemari arsip dan meja kosong yang sudah lama tidak dipakai. Dari tempat itu, aku bisa melihat sebagian besar ruangan tanpa benar-benar terlihat oleh siapa pun.
+Aku membuka tas, mengeluarkan botol minum, lalu duduk di kursiku, di antara lemari arsip dan meja kosong yang sudah lama tidak dipakai. Dari tempat itu, aku bisa melihat sebagian besar ruangan tanpa benar-benar terlihat oleh siapa pun.
 
 Sudah empat tahun aku bekerja di sini. Empat tahun mengurus berkas, mengecek angka, mengirim dokumen, dan memastikan hal-hal kecil tidak terlewat. Aku tahu letak hampir semua map lama. Aku hafal printer mana yang suka macet dan siapa yang harus dihubungi kalau persediaan kertas menipis.
 
@@ -82,7 +82,7 @@ Namun, pagi itu aku baru tahu bahwa orang-orang di lantai lain punya nama untukk
 
 Bukan nama yang tertulis di kartu identitas.
 
-Aku mengusap kedua telinga, lalu buru-buru menurunkan tangan ketika sadar gerakanku terlihat oleh pantulan kaca lemari. Ujung telingaku terasa panas. Entah benar-benar merah atau hanya perasaanku sendiri.
+Aku menyentuh ujung telingaku, lalu buru-buru menurunkan tangan ketika melihat gerakanku terpantul di kaca lemari. Kulitnya terasa panas. Mungkin memang merah.
 
 Di layar komputer, kolom kata sandi menunggu.
 
