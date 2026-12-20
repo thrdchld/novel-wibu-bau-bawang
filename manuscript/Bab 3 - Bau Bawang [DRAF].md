@@ -30,10 +30,8 @@ Yang lain tertawa. Bukan tawa yang direncanakan untuk menyakiti seseorang. Hanya
 
 Tidak ada satu orang yang bisa disebut sebagai pencetusnya. Julukan itu terbentuk dari beberapa potongan percakapan, bukan dari sebuah keputusan. Dimas mengingatkan mereka agar tidak mengatakannya langsung kepada Bayu.
 
-Menurut cerita Dimas, ia sudah mendengar julukan itu lagi pada awal Desember. Ia tahu Bayu akan malu jika mendengarnya, jadi ia memilih diam. Ia bahkan sempat mengajukan permintaan kepada bagian IT untuk mengganti alias email Bayu. Permintaan itu ditolak karena sistem lama masih digunakan dan baru akan diganti pada Juli.
+Menurut cerita Dimas, ia tidak ikut menambahkan lelucon itu. Ia meminta rekan-rekan mereka agar tidak menyebut julukan tersebut langsung kepada Bayu. Namun, celetukan itu telanjur menyebar melalui grup WhatsApp **Ngopi Lantai 12**.
 
-Bayu baru memahami semua bagian itu setelah Dimas menceritakannya kemudian. Saat malam ramen berlangsung, ia pulang dengan kemeja berbau bawang putih dan tidak tahu bahwa dua hal yang tampaknya sepele telah disatukan menjadi sesuatu yang akan mengikutinya ke kantor.
+Pada awal Desember, Dimas mendengar julukan itu lagi. Ia tahu Bayu akan malu jika mendengarnya, jadi ia memilih diam. Ia bahkan sempat mengajukan permintaan kepada bagian IT untuk mengganti alias email Bayu. Permintaan itu ditolak karena sistem lama masih digunakan dan baru akan diganti pada Juli.
 
-Setelah itu, celetukan tersebut menyebar melalui grup WhatsApp **Ngopi Lantai 12**. Bayu tidak tahu kapan tepatnya nama itu mulai digunakan orang-orang di luar meja makan. Ia juga tidak tahu bahwa Dimas telah berusaha mengganti alias emailnya, meski permintaan itu ditolak karena sistem lama belum akan diganti sampai Juli.
-
-Saat makan ramen, Bayu pulang dengan kemeja berbau bawang putih. Ia tidak tahu bahwa tulisan pada lanyard dan aroma yang tertinggal di bajunya baru saja disatukan menjadi julukan yang kelak akan ia dengar di kantor.
+Bayu baru mengetahui tindakan Dimas tersebut setelah mereka membicarakannya kemudian. Pada malam ramen itu, ia pulang tanpa tahu bahwa lanyard dan aroma bawang putih di kemejanya telah disatukan menjadi julukan yang akan mengikutinya ke kantor.
