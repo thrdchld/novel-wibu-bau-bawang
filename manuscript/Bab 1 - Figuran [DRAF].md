@@ -1,8 +1,6 @@
 **Bab 1: Figuran**
 
-Senin pagi di bulan Januari selalu punya cara sendiri untuk membuat orang merasa belum siap menghadapi hidup.
-
-Bagi sebagian orang, mungkin karena harus kembali bekerja setelah akhir pekan. Bagi yang lain, karena macet, antrean kopi, atau pesan dari atasan yang masuk sebelum jam kerja. Bagiku, masalahnya lebih sederhana: aku harus membawa satu rim kertas fotokopi dari ruang persediaan ke lantai dua belas, sementara tali tas selempangku terus melorot.
+Pagi itu, Senin pertama yang terasa panjang setelah akhir pekan, aku harus membawa satu rim kertas fotokopi dari ruang persediaan ke lantai dua belas. Tali tas selempangku terus melorot, sementara kedua tanganku sudah penuh.
 
 Satu rim kertas bukan beban yang mustahil dibawa. Masalahnya, aku juga sudah membawa laptop, botol minum, dan bekal makan siang. Kedua tanganku jadi penuh.
 
@@ -42,7 +40,7 @@ Temannya tertawa pendek.
 
 Aku menatap angka digital di atas pintu lift. Angkanya berubah satu per satu, seolah-olah itu hal paling menarik di dunia. Sebelas. Dua belas.
 
-Rasanya aneh mendengar namamu disebut oleh orang yang bahkan tidak tahu namamu.
+Rasanya aneh mendengar namaku disebut oleh orang yang bahkan tidak tahu siapa aku.
 
 Aku ingin berbalik dan bertanya dari mana mereka mendapat julukan itu. Aku juga ingin mengatakan bahwa julukan tersebut sama sekali tidak lucu. Namun, aku hanya berdiri mematung sambil memeluk kardus kertas.
 
@@ -78,7 +76,7 @@ Aku membuka tas, mengeluarkan botol minum, lalu duduk di kursiku, di antara lema
 
 Sudah empat tahun aku bekerja di sini. Empat tahun mengurus berkas, mengecek angka, mengirim dokumen, dan memastikan hal-hal kecil tidak terlewat. Aku tahu letak hampir semua map lama. Aku hafal printer mana yang suka macet dan siapa yang harus dihubungi kalau persediaan kertas menipis.
 
-Namun, pagi itu aku baru tahu bahwa orang-orang di lantai lain punya nama untukku.
+Pagi itu aku baru tahu bahwa orang-orang di lantai lain punya julukan untukku.
 
 Bukan nama yang tertulis di kartu identitas.
 
