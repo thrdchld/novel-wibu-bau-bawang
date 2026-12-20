@@ -27,7 +27,7 @@
 - **Subgenre:** Komedi kantor, romansa ringan, slice of life, kisah pencarian jati diri **[FINAL]**
 - **Target pembaca:** Pekerja muda dan mahasiswa akhir (18–32 tahun) yang suka bacaan ringan, pernah merasa tidak terlihat atau pernah dijuluki hal memalukan. **Tidak harus penggemar anime.** Semua referensi dijelaskan dengan bahasa awam. **[KANON]**
 - **Platform:** Web novel serial berbahasa Indonesia, rilis bab demi bab, format ramah ponsel **[FINAL]**
-- **POV:** Bab utama orang pertama "aku" (Bayu). Bab sisipan orang ketiga terbatas pada tokoh yang bersangkutan (pengecualian di bagian 11). **[FINAL]**
+- **POV:** Seluruh bab utama memakai orang ketiga terbatas dengan Bayu sebagai pusat fokalisasi. Bab sisipan memakai orang ketiga terbatas pada tokoh yang bersangkutan, dengan pengecualian format di bagian 11. **[FINAL — diperbarui atas keputusan penulis]**
 - **Bentuk waktu:** Lampau **[FINAL]**
 - **Nuansa utama:** Hangat, ringan, canggung-lucu, sedikit getir di tengah, manis di akhir. Klise tidak masalah. **[KANON]**
 - **Status proyek:** Perencanaan selesai, siap ditulis
@@ -250,7 +250,7 @@ Pemeriksaan 7 poin telah dilakukan untuk keenam arc dan sudah memuat perbaikan h
 **Catatan penamaan [KANON: prinsip; FINAL: nama]:** Nama dibuat sesuai stereotipnya agar langsung dikenali. Nama tokoh utama dirancang agar julukannya lahir natural dari namanya. Nama Hana sengaja samar (dipakai di banyak negara) sehingga keturunan Jepangnya menjadi kejutan, dan sengaja berbeda jauh dari "Bayu".
 
 ### Bayu Tangguh Wibowo ("Bayu"; persona: "Mode Kurogane")
-- **Peran dalam cerita:** Tokoh utama dan narator.
+- **Peran dalam cerita:** Tokoh utama dan pusat fokalisasi seluruh bab utama. Cerita tidak lagi dinarasikan oleh Bayu sebagai "aku".
 - **Usia / tahap hidup:** 27 tahun, tahun keempat bekerja.
 - **Penampilan dan ciri khas:** Tinggi sedang, agak kurus, kacamata bulat, kemeja sedikit kebesaran. Ransel dengan 14 pin enamel yang ia sembunyikan di bagian dalam. Mode Kurogane: kacamata hitam, jas kekecilan, parfum berlebihan.
 - **Kepribadian:** Baik hati, canggung, tulus, banyak berpikir, gampang malu dan panik. Menafsirkan hidup sebagai manga.
@@ -262,7 +262,7 @@ Pemeriksaan 7 poin telah dilakukan untuk keenam arc dan sudah memuat perbaikan h
 - **Ketakutan / kelemahan:** Takut tidak dianggap ada dan ditertawakan. Memilih jalan pintas. Menyalin gaya tanpa memahami isinya.
 - **Konflik pribadi:** Manga adalah pegangan sekaligus alasan ia malu.
 - **Perkembangan karakter:** "Aku harus jadi tokoh lain" → "Aku antagonis di ceritaku sendiri" → "Kewibuanku bagian dariku".
-- **Cara bicara dan pilihan kata:** Narasi deadpan. Di kantor sopan dan agak kaku. Mode Kurogane pelan dan dramatis. Di monolog batin ia menjelaskan referensi seolah berbicara pada pembaca awam.
+- **Cara bicara dan pilihan kata:** Bayu berbicara sopan dan agak kaku di kantor. Mode Kurogane pelan dan dramatis. Narasi orang ketiga tetap dekat pada cara pikir Bayu: deadpan, jujur, dan kadang menyindir dirinya sendiri. Referensi dijelaskan melalui pikiran, asosiasi, atau pengamatan Bayu, bukan dengan sapaan langsung kepada pembaca.
 - **Hal yang tidak akan dilakukan:** Menyakiti orang secara fisik, merendahkan orang secara kejam, korupsi atau menggelapkan uang, melecehkan. Batas kecurangan hanya terlanggar sekali: mengklaim kerja Dimas.
 
 **Asal nama:** "Bayu Tangguh" khas nama harapan orang tua Jawa. "Wibowo" nama belakang Jawa yang mirip "wibu". **Ba**yu + **Tang**guh membentuk "Batang".
@@ -441,7 +441,7 @@ Pekerjaan dan reputasi Bayu, persahabatan dengan Dimas, hubungan dengan Hana, ha
 Pisahkan pengetahuan pembaca dari pengetahuan setiap tokoh. Hana hanya tahu dari pengamatan sendiri (jadwal tidak cocok, cerita berubah, nama klien tidak ada di sistem vendor) dan dari melihat kebaikan Bayu.
 
 ## 11. Panduan Penulisan
-- **Suara narator:** Bayu. Deadpan, jujur, menyindir diri sendiri, dengan sentuhan dramatis berlebihan saat membayangkan dirinya tokoh manga. Narasi menyisakan jarak lucu antara apa yang ia bayangkan dan kenyataan. **[FINAL]**
+- **Suara narasi:** Orang ketiga terbatas yang melekat pada Bayu. Narasi deadpan, jujur, dan menyisakan jarak lucu antara apa yang Bayu bayangkan dan kenyataan. Sentuhan dramatis berlebihan muncul ketika Bayu membayangkan dirinya sebagai tokoh manga. Narator bukan Bayu dan tidak memakai "aku" sebagai suara pencerita. **[FINAL — diperbarui atas keputusan penulis]**
 - **Gaya bahasa:** Bahasa Indonesia urban khas Jakarta: santai, rapi, dan mudah dibaca di ponsel. Kalimat pendek–sedang. Serapan bahasa Inggris yang sudah lazim dipakai sehari-hari (meeting, deadline, presentasi, vibes, random, awkward, ngopi, chat) dibiarkan apa adanya dan tidak diterjemahkan paksa. Istilah Inggris yang jarang dipakai orang awam tetap dijelaskan lewat konteks. Tanpa slang yang cepat basi. **[KANON]**
 - **Gaya dialog:** Natural, singkat, seperti obrolan kantor. **Dialog tidak dibuat-buat lucu.** Tanpa punchline paksa. **[KANON]**
 - **Tingkat formalitas:** Kantor semi-formal ("Pak/Bu/Mas/Mbak" untuk atasan dan senior). Antarteman dekat "gue-lo" ringan atau "aku-kamu". Narasi semi-santai.
@@ -457,7 +457,7 @@ Pisahkan pengetahuan pembaca dari pengetahuan setiap tokoh. Hana hanya tahu dari
 - **Aturan Selipan Penjelasan untuk Awam [KANON: wajib; FINAL: format]:**
   1. Setiap referensi anime/manga/jejepangan dijelaskan 1–2 kalimat saat pertama muncul.
   2. Penjelasan harus bisa dimengerti orang yang belum pernah menonton apa pun, memakai analogi sehari-hari (kantor, sinetron, sepak bola, warung, ojek online).
-  3. Penjelasan adalah suara Bayu, bukan catatan kaki dan bukan kuliah.
+  3. Penjelasan disampaikan melalui pikiran, asosiasi, atau pengamatan Bayu, bukan catatan kaki, kuliah, atau sapaan langsung kepada pembaca.
   4. Satu penjelasan per referensi. Selanjutnya cukup pengingat.
   5. Tanpa spoiler besar karya nyata.
   6. Tanpa menggurui dan tanpa merendahkan awam maupun penggemar.
@@ -489,7 +489,7 @@ Pisahkan pengetahuan pembaca dari pengetahuan setiap tokoh. Hana hanya tahu dari
   - **Arc 4:** Tempo naik. Keruntuhan di jamuan terasa menumpuk, bukan satu lelucon.
   - **Arc 5:** Nada getir, komedi dikurangi tetapi tidak hilang. Tanpa melodrama berlebihan.
   - **Arc 6:** Nada hangat dan lega. Humor kembali, kali ini dengan Bayu yang jujur.
-  - **Bab sisipan:** Orang ketiga terbatas pada tokohnya. Pengecualian: S10 berformat percakapan grup, S13 sudut pandang kucing yang jenaka, S14 cuplikan manga fiksi. Sisipan tidak membocorkan peristiwa utama yang belum terjadi.
+  - **Bab utama:** Orang ketiga terbatas pada Bayu. Narasi hanya menyampaikan hal yang Bayu ketahui, lihat, dengar, ingat, pikirkan, atau simpulkan secara masuk akal. Jangan berpindah ke pikiran tokoh lain dalam adegan yang sama (*head-hopping*); emosi tokoh lain ditampilkan lewat ucapan, tindakan, dan tanda yang dapat diamati Bayu. Bentuk waktu lampau. Pikiran Bayu boleh disampaikan dengan gaya tidak langsung bebas atau monolog batin singkat; hindari pola mekanis "Bayu berpikir/merasa" di setiap paragraf.\n- **Bab sisipan:** Tetap memakai orang ketiga terbatas pada tokohnya. Pengecualian: S10 berformat percakapan grup, S13 sudut pandang kucing yang jenaka, S14 cuplikan manga fiksi. Sisipan tidak membocorkan peristiwa utama yang belum terjadi.
 - **Hal yang harus dihindari:**
   - Dialog lawakan yang dipaksakan atau punchline berlebihan.
   - Referensi manga yang tidak memengaruhi keputusan atau emosi.
