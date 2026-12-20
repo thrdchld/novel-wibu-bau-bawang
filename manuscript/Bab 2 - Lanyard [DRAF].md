@@ -4,7 +4,11 @@ Menjelang akhir November, Bayu menerima sebuah lanyard yang kelak lebih sering i
 
 Gathering akhir tahun PT Lintas Nusa Digital berlangsung di sebuah ruang acara yang disewa perusahaan. Musik diputar cukup keras untuk membuat percakapan harus diulang, tetapi tidak cukup keras untuk menutupi suara orang-orang yang tertawa di dekat meja makanan. Beberapa pegawai sudah melepas sepatu formal mereka. Yang lain sibuk berfoto dengan latar dekorasi perusahaan.
 
-Bayu berdiri di dekat meja registrasi sambil memeriksa kartu namanya.
+Bayu berdiri di dekat meja registrasi saat Mbak Santi menyerahkan sebuah lanyard kepadanya.
+
+“Ini tanda pengenalmu, Mas Bayu.”
+
+Bayu memeriksa kartu yang tergantung di ujung tali itu.
 
 Nama yang tercetak di sana bukan nama lengkapnya.
 
@@ -26,17 +30,17 @@ Selama ini Bayu tidak terlalu memikirkannya. Alias itu muncul di kolom pengirim 
 
 Setidaknya, begitu pikirnya sebelum melihat tulisan itu dicetak besar-besar.
 
-“Ini buat tanda pengenal, ya?” tanya Bayu.
+Mbak Santi masih berdiri di dekat meja registrasi, membagikan lanyard kepada pegawai yang datang belakangan. Bayu mengangkat kartunya sedikit.
 
-Dimas mengangguk ke arah meja registrasi. “Kayaknya. Semua orang dapat.”
+“Ini pakai alias email, ya, Mbak?”
 
-Mbak Santi, yang sejak tadi mengatur pembagian perlengkapan acara, datang membawa beberapa lanyard lain. “Mas Bayu, sudah dapat? Jangan sampai ketuker, ya. Tadi ada yang namanya mirip.”
+Santi melirik tulisan itu. “Iya. Biar gampang, datanya memang ambil dari sistem.”
 
-“Sudah, Mbak.”
+“Bisa diganti?”
 
-Santi melirik kartu di tangannya. “Oh, pakai alias email. Biar gampang, datanya memang ambil dari sistem.”
+“Wah, kalau sudah dicetak sepertinya susah. Coba nanti tanya bagian IT, ya.”
 
-Bayu ingin bertanya apakah masih bisa diganti. Namun, Santi sudah dipanggil seseorang dari meja sebelah. Ia hanya sempat mengucapkan terima kasih sebelum perempuan itu pergi lagi.
+Seseorang memanggil Santi dari meja sebelah. Ia bergegas menghampiri mereka sebelum Bayu sempat bertanya lagi.
 
 Bayu memasang lanyard di leher. Tulisan BA TANG menggantung tepat di depan dadanya.
 
