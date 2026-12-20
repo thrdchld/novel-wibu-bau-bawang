@@ -16,7 +16,7 @@ Nama yang tercetak di sana bukan nama lengkapnya.
 
 Ia mengernyit.
 
-“Kenapa, Yu?” Dimas muncul di sebelahnya dengan dua gelas minuman. “Salah nama?”
+“Kenapa, Yu?” Dimas muncul di sebelahnya, menyodorkan satu dari dua gelas minuman yang dibawanya. “Salah nama?”
 
 “Bukan salah nama.” Bayu mengangkat kartu itu. “Ini alamat email gue.”
 
@@ -30,17 +30,11 @@ Selama ini Bayu tidak terlalu memikirkannya. Alias itu muncul di kolom pengirim 
 
 Setidaknya, begitu pikirnya sebelum melihat tulisan itu dicetak besar-besar.
 
-Mbak Santi masih berdiri di dekat meja registrasi, membagikan lanyard kepada pegawai yang datang belakangan. Bayu mengangkat kartunya sedikit.
+Mbak Santi masih berdiri di dekat meja registrasi, membagikan lanyard kepada pegawai yang datang belakangan. Bayu mengangkat kartunya sedikit. Santi melirik tulisan itu.
 
-“Ini pakai alias email, ya, Mbak?”
+“Oh, pakai alias email. Biar gampang, datanya memang ambil dari sistem.”
 
-Santi melirik tulisan itu. “Iya. Biar gampang, datanya memang ambil dari sistem.”
-
-“Bisa diganti?”
-
-“Wah, kalau sudah dicetak sepertinya susah. Coba nanti tanya bagian IT, ya.”
-
-Seseorang memanggil Santi dari meja sebelah. Ia bergegas menghampiri mereka sebelum Bayu sempat bertanya lagi.
+Seseorang memanggil Santi dari meja sebelah. Ia bergegas menghampiri mereka.
 
 Bayu memasang lanyard di leher. Tulisan BA TANG menggantung tepat di depan dadanya.
 
@@ -62,9 +56,7 @@ Ketika acara berakhir, Bayu melepas lanyard dan memasukkannya ke tas. Ia berniat
 
 Namun, saat sampai di rumah, ia justru menyimpannya di laci bersama beberapa kartu akses lama. Mungkin karena masih bisa dipakai untuk acara kantor berikutnya. Mungkin juga karena ia merasa sayang membuang barang yang masih bagus.
 
-Ia tidak tahu bahwa dua potongan nama itu akan diingat orang lain.
+Bagi Bayu, BA TANG hanya alias email yang dicetak terlalu besar, sebuah singkatan aneh yang sudah lama ia gunakan tanpa masalah.
 
-Bagi Bayu, BA TANG hanya alias email yang dicetak terlalu besar. Sebuah singkatan aneh yang sudah lama ia gunakan tanpa masalah.
-
-Dan untuk sementara, memang hanya itu.
+Ia belum tahu bahwa dua potongan nama itu akan diingat orang lain.
 
