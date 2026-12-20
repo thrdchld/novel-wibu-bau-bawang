@@ -1,31 +1,31 @@
-# [Judul Novel]
+# Wibu Bau Batang
 
-**Penulis:** [Nama pena]  
-**Genre:** MetroPop [subgenre]  
-**POV:** [Sudut pandang]  
-**Status:** Perencanaan
+**Penulis:** Komitan Kiyan  
+**Genre:** MetroPop — komedi kantor, romansa ringan, slice of life, pencarian jati diri  
+**POV:** Orang pertama (Bayu) untuk bab utama; POV khusus untuk bab sisipan sesuai Story Bible  
+**Status:** Siap ditulis — Bab 1 belum dimulai
 
-Repo ini adalah ruang kerja untuk satu novel. Semua dokumen dan naskah di dalamnya harus merujuk pada cerita yang sama.
+Repo ini adalah ruang kerja novel **Wibu Bau Batang**. Nama repository `novel-wibu-bau-bawang` hanya slug GitHub; judul kanon cerita tetap **Wibu Bau Batang**.
 
 ## Mulai bekerja
 
-1. Baca `AI_INSTRUCTIONS.md` sebelum mengerjakan cerita.
-2. Lengkapi atau adaptasikan bahan cerita ke `story-bible.md`.
-3. Periksa kesiapan arc yang akan dimulai sebelum menulis arc tersebut.
-4. Tulis satu bab pada satu waktu: commit draf, lalu tiga audit berurutan (kontinuitas/logika, bahasa/karakterisasi, editorial), masing-masing dengan checkpoint commit. Setelah validasi regresi, serahkan bab untuk persetujuan penulis; jangan lanjut ke bab berikutnya sebelum disetujui.
-5. Simpan naskah di `manuscript/`.
-6. Perbarui `STORY_FACTS.md` hanya setelah bab disetujui penulis.
-7. Simpan koreksi lintas bab di `revision-notes.md`.
+1. Baca `AI_INSTRUCTIONS.md` sebelum menulis atau mengubah dokumen.
+2. Gunakan `story-bible.md` sebagai satu-satunya Story Bible utama, termasuk seluruh lampirannya.
+3. Ikuti enam arc, 120 bab utama, dan 14 bab sisipan sesuai urutan Lampiran D. Bab sisipan wajib ditulis pada posisi yang ditentukan.
+4. Tulis satu bab pada satu waktu: commit draf, jalankan tiga audit berurutan, lakukan validasi regresi, lalu serahkan untuk persetujuan penulis.
+5. Jangan menulis bab berikutnya sebelum bab sebelumnya disetujui secara eksplisit.
+6. Perbarui `STORY_FACTS.md` hanya setelah bab disetujui.
+7. Catat koreksi lintas bab di `revision-notes.md` hanya jika memang berlaku sebagai aturan ke depan.
 
 ## Dokumen proyek
 
-- `AI_INSTRUCTIONS.md`: aturan kerja AI, termasuk prosedur penulisan dan tiga lapis audit.
-- `story-bible.md`: rancangan, karakter, arc, kanon dasar, dan panduan gaya.
-- `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui dan posisi cerita.
-- `revision-notes.md`: koreksi serta preferensi editorial yang berlaku ke depan.
-- `manuscript/`: naskah bab, satu file per bab.
-- `docs/TEMPLATE_GUIDE.md`: penjelasan penggunaan template induk. Dokumen ini bukan sumber kanon cerita.
+- `AI_INSTRUCTIONS.md`: aturan kerja AI dan prosedur tiga lapis audit, termasuk aturan khusus proyek.
+- `story-bible.md`: Story Bible utama, rancangan cerita, karakter, arc, kanon, gaya, dan Lampiran A–E.
+- `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui. Saat ini belum ada bab yang disetujui.
+- `revision-notes.md`: koreksi dan preferensi editorial lintas bab.
+- `manuscript/`: naskah bab utama dan bab sisipan, satu file per bab.
+- `docs/TEMPLATE_GUIDE.md`: panduan template induk; bukan sumber kanon cerita.
 
-## Prinsip
+## Prinsip kerja
 
-Rancang arc secukupnya, periksa sebelum memulai, lalu kerjakan bab satu per satu. Jangan mengunci jumlah bab atau memaksakan panjang tertentu jika kebutuhan cerita berbeda. Jangan mengubah rencana menjadi fakta, dan jangan mengubah kanon tanpa keputusan penulis.
+Peta bab dan keputusan final dalam Story Bible dipertahankan. Detail adegan insidental boleh dikembangkan selama tidak mengubah kanon, kronologi penting, motivasi, pengetahuan tokoh, atau payoff. Draf tidak menjadi kanon sebelum disetujui penulis.

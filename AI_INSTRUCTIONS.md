@@ -49,6 +49,22 @@ Jika penulis meminta menyiapkan repo dari Story Bible atau bahan cerita lama:
 
 Jangan mulai menulis bab hanya karena bahan sudah dipindahkan. Tugas adaptasi dan tugas penulisan adalah dua tahap berbeda.
 
+## 3A. Aturan khusus proyek — Wibu Bau Batang
+
+Bagian ini adalah ketentuan khusus proyek dan mengesampingkan pedoman template yang masih bersifat umum jika keduanya berbeda.
+
+1. **Story Bible utama hanya `story-bible.md`.** Jangan memakai salinan lama atau dokumen lain sebagai sumber cerita. Lampiran A–E di dalamnya merupakan bagian dari Story Bible dan wajib dibaca sesuai kebutuhan.
+2. Judul kanon adalah **Wibu Bau Batang**. Nama repository `novel-wibu-bau-bawang` adalah slug repository, bukan judul novel.
+3. Struktur cerita sudah dikunci: enam arc, 120 bab utama, dan 14 bab sisipan (S1–S14). Ikuti urutan dan penempatan tepat sesuai Lampiran D. Bab sisipan wajib ditulis pada posisi yang ditentukan, bukan dikumpulkan di akhir. Jangan menomori ulang, memindahkan, menggabungkan, atau menghilangkan bab.
+4. Untuk Bab 1–120, gunakan POV orang pertama "aku" dari Bayu dan bentuk waktu lampau. Bab sisipan mengikuti POV dan format khusus yang ditentukan di Story Bible; pengecualian yang sudah ditetapkan (S10, S13, S14) harus dipertahankan.
+5. Peristiwa pada peta bab Lampiran D adalah kewajiban cerita pada bab yang ditentukan dan urutannya. Adegan penghubung boleh dikembangkan secara wajar, tetapi tidak boleh memindahkan payoff, membocorkan rahasia lebih awal, mengubah motivasi, atau mengganti hasil peristiwa yang sudah dikunci.
+6. Setiap keputusan penting Bayu harus memperlihatkan Mesin Keputusan Wibu: referensi yang relevan, kesimpulan Bayu (yang bisa keliru), lalu penerapan di dunia nyata. Referensi budaya Jepang/anime/manga yang pertama kali muncul harus dijelaskan singkat untuk pembaca awam sesuai Bagian 11 dan Lampiran C. Parafrase karya nyata; jangan menyalin dialog atau liriknya.
+7. Pertanyaan yang secara eksplisit dibiarkan tanpa jawaban pada Lampiran E bagian 2 tidak boleh dijawab, ditebak, atau diberi petunjuk yang secara efektif mengunci jawabannya.
+8. Story Bible menyatakan detail kecil yang tidak tercantum boleh diputuskan AI. Izin ini hanya berlaku untuk detail insidental yang tidak mengubah kanon, sebab-akibat, motivasi, karakter, pengetahuan tokoh, kronologi penting, atau payoff. Jika kekosongan menyentuh salah satu hal tersebut, hentikan dan minta keputusan penulis. Jangan menambahkan detail insidental ke Story Facts sebelum bab disetujui.
+9. Panjang bab dan gaya mengikuti ketentuan khusus Story Bible. Pedoman umum template tidak boleh memaksa bab menjadi lebih panjang atau mengubah pacing yang sudah ditetapkan.
+10. Untuk bab sisipan, gunakan nama file `S[N] - [Judul] [DRAF].md`; untuk bab utama gunakan `Bab [N] - [Judul] [DRAF].md`. Keduanya menjalani proses draf, tiga audit, validasi regresi, dan persetujuan yang sama. Gunakan awalan `S[N]` pada pesan commit untuk bab sisipan.
+11. Sebelum menulis Bab 1, baca ulang secara khusus: identitas dan premis; Arc 1; profil Bayu, Hana, Dimas, Kevin, Bu Rini, dan Keisha; aturan POV dan gaya; Mesin Keputusan Wibu; Lampiran A; serta baris Bab 1 pada Lampiran D. Bab 1 hanya mengerjakan peristiwa Bab 1. Jangan memasukkan kejadian Bab 2–6 ke dalam Bab 1.
+
 ## 4. Perencanaan arc
 
 Rancang arc berdasarkan perkembangan dramatik, bukan pembagian nomor bab yang rata. Untuk setiap arc, tetapkan secukupnya:
@@ -89,7 +105,7 @@ Tulis satu bab utuh sebagai draf. Lakukan pemeriksaan dasar sebelum commit:
 - Dialog dan narasi dapat dipahami.
 - Format sesuai panduan proyek.
 
-Simpan satu file bab di `manuscript/` dengan pola nama `Bab [N] - [Judul] [DRAF].md`. Gunakan nama yang sama sepanjang proses draf dan audit. Commit dengan pesan seperti `Draft Bab 1: [Judul]`.
+Simpan satu file di `manuscript/`. Bab utama memakai pola `Bab [N] - [Judul] [DRAF].md`; bab sisipan memakai pola `S[N] - [Judul] [DRAF].md`. Gunakan nama yang sama sepanjang proses draf dan audit. Commit dengan pesan seperti `Draft Bab 1: [Judul]` atau `Draft S1: [Judul]`.
 
 Commit ini adalah checkpoint draf, **bukan persetujuan kanon**.
 
@@ -119,7 +135,7 @@ Periksa versi hasil Audit Lapis 1. Fokus:
 7. Pastikan karakter tidak berbicara atau bertindak hanya demi menyampaikan informasi kepada pembaca.
 8. Terapkan semua Revision Notes aktif dan aturan gaya khusus dalam Story Bible.
 
-Perbaiki yang memang meningkatkan kualitas tanpa merusak bagian yang sudah bekerja atau mengubah fakta. Commit dengan pesan `Audit 2 - bahasa dan karakterisasi Bab 1`.
+Perbaiki yang memang meningkatkan kualitas tanpa merusak bagian yang sudah bekerja atau mengubah fakta. Commit dengan pesan `Audit 2 - bahasa dan karakterisasi Bab 1` (atau `Audit 2 - bahasa dan karakterisasi S1` untuk sisipan).
 
 ### Audit Lapis 3 — Editorial, ritme, dan pengalaman pembaca, lalu commit
 
@@ -133,7 +149,7 @@ Baca versi hasil Audit Lapis 2 secara utuh sebagai pembaca. Jangan hanya mencari
 7. Apakah penutup terasa memuaskan untuk bab ini sekaligus memberi dorongan alami ke bab berikutnya, tanpa cliffhanger yang dipaksakan?
 8. Apakah ada bagian yang membingungkan, terasa janggal, terlalu cepat, terlalu lambat, atau tidak memberi nilai bagi cerita?
 
-Lakukan perbaikan akhir dengan menjaga hasil dua audit sebelumnya. Jangan menambah konflik atau kejutan baru hanya demi membuat bab lebih dramatis. Commit dengan pesan `Audit 3 - editorial akhir Bab 1`.
+Lakukan perbaikan akhir dengan menjaga hasil dua audit sebelumnya. Jangan menambah konflik atau kejutan baru hanya demi membuat bab lebih dramatis. Commit dengan pesan `Audit 3 - editorial akhir Bab 1` (atau `Audit 3 - editorial akhir S1` untuk sisipan).
 
 ### Validasi akhir setelah tiga audit (tanpa commit terpisah)
 
