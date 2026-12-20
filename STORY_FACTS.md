@@ -4,11 +4,11 @@
 
 **Bab terakhir yang disetujui:** Bab 2 — Lanyard  
 **Arc aktif:** Arc 1 — Episode 1: Figuran  
-**Status kanon:** Bab 1 disetujui
+**Status kanon:** Bab 1–2 disetujui
 
 ## 1. Posisi Cerita Sekarang
 
-Senin pagi pada awal Januari. Bayu telah mendengar julukan yang beredar tentang dirinya, tetapi belum mengetahui asal-usulnya. Ia juga belum mengetahui bahwa alias emailnya pernah dicetak pada lanyard gathering kantor akhir November.
+Senin pagi pada awal Januari. Bayu telah mendengar julukan yang beredar tentang dirinya, tetapi belum mengetahui asal-usulnya. Ia ingat alias email ba.tang tercetak pada lanyard gathering akhir November, tetapi belum menghubungkannya dengan julukan tersebut.
 
 ## 2. Ringkasan Kejadian per Bab
 
