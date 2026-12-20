@@ -1,10 +1,10 @@
 **Bab 3: Bau Bawang**
 
-Malam makan ramen itu baru benar-benar punya arti setelah Dimas menceritakan bagian yang tidak Bayu lihat. Saat kejadian, Bayu hanya mengingat makan malam beberapa hari setelah gathering, kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
+Malam itu baru mendapat arti lain bagi Bayu setelah Dimas menceritakan bagian yang tidak ia lihat. Saat kejadian, Bayu hanya mengingat makan malam beberapa hari setelah gathering, kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
 
 Malam itu, mereka memilih kedai ramen tidak jauh dari kantor. Tempatnya kecil, dengan meja kayu yang berdekatan dan dapur terbuka di belakang kasir. Uap dari panci kuah membuat kaca depan sedikit berembun. Bayu duduk berhadapan dengan Dimas, sementara dua rekan dari bagian lain mengisi kursi di sisi meja.
 
-Bayu memesan ramen dengan kuah tonkotsu. Dimas memilih yang pedas, lalu menambahkan satu porsi gyoza untuk dimakan bersama. Mereka membicarakan pekerjaan yang belum selesai, jadwal akhir tahun, dan rencana libur yang sebagian besar hanya berupa keinginan tidur lebih lama.
+Bayu memesan ramen dengan kuah tonkotsu. Dimas memilih yang pedas, lalu menambahkan satu porsi gyoza untuk dimakan bersama. Mereka membicarakan pekerjaan yang belum selesai, jadwal akhir tahun, dan rencana libur, yang bagi sebagian besar dari mereka berarti tidur lebih lama.
 
 Di tengah makan, Bayu mengambil bawang putih cincang dari wadah kecil di meja. Ia menambahkannya ke kuah tanpa banyak berpikir. Aromanya langsung naik, tajam dan hangat.
 
@@ -12,7 +12,7 @@ Di tengah makan, Bayu mengambil bawang putih cincang dari wadah kecil di meja. I
 
 “Biar enak.”
 
-“Besok kalau masih kecium, jangan salahin gue.”
+“Nanti bajumu ikut bau bawang.”
 
 Bayu hanya tertawa kecil. Ia sudah telanjur mengaduk bawang putih itu ke dalam kuah.
 
@@ -26,9 +26,9 @@ Seseorang lalu teringat tulisan di lanyard Bayu.
 
 “BA TANG,” katanya, menyambungkan dua hal yang sebenarnya tidak ada hubungannya.
 
-Yang lain tertawa. Bukan tawa yang direncanakan untuk menyakiti seseorang. Hanya celetukan spontan yang terasa lucu di meja makan, lalu diteruskan karena mudah diingat.
+Mereka tertawa sebentar. Lelucon itu terdengar ringan karena Bayu sudah tidak ada di meja.
 
-Tidak ada satu orang yang bisa disebut sebagai pencetusnya. Julukan itu terbentuk dari beberapa potongan percakapan, bukan dari sebuah keputusan. Dimas mengingatkan mereka agar tidak mengatakannya langsung kepada Bayu.
+Tidak ada satu orang yang bisa disebut sebagai pencetusnya. Julukan itu terbentuk dari beberapa potongan percakapan, bukan dari sebuah keputusan.
 
 Menurut cerita Dimas, ia tidak ikut menambahkan lelucon itu. Ia meminta rekan-rekan mereka agar tidak menyebut julukan tersebut langsung kepada Bayu. Namun, celetukan itu telanjur menyebar melalui grup WhatsApp **Ngopi Lantai 12**.
 
