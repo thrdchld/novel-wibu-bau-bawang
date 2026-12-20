@@ -32,9 +32,9 @@ Aku menunduk sedikit, memastikan kardus kertas tidak miring. Obrolan kantor buka
 
 Jari-jariku mengencang pada sisi kardus.
 
-Aku tidak langsung mengangkat kepala. Barangkali mereka sedang membicarakan orang lain. Kantor ini punya banyak pegawai. Bisa saja ada orang lain yang menyukai anime, punya nama yang mirip, atau kebetulan sedang membawa sesuatu yang berbau bawang.
+Aku tidak langsung mengangkat kepala. Barangkali mereka sedang membicarakan orang lain. Kantor ini punya banyak pegawai, dan aku bukan satu-satunya orang yang menyukai anime.
 
-Tapi tidak ada alasan bagus untuk percaya pada kemungkinan itu.
+Namun, mereka baru saja menyebut anak pengadaan. Aku bekerja di bagian pengadaan.
 
 “Katanya begitu,” sahut orang pertama. “Aku baru dengar juga. Lucu, sih.”
 
