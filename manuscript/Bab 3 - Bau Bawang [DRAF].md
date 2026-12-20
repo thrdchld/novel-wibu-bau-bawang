@@ -20,7 +20,7 @@ Setelah makan, mereka berjalan keluar bersama. Bayu merasa kemejanya menyimpan a
 
 Itulah bagian yang benar-benar diingat Bayu.
 
-Dari cerita Dimas, setelah Bayu pergi, obrolan di meja belum langsung selesai. Salah satu rekan mereka mengeluh aroma bawang putih masih tertinggal. Rekan yang lain menyinggung meme lama tentang “wibu bau bawang”, lelucon internet yang menyindir penggemar anime seolah-olah mereka jarang mandi. Kata “bawang” dipakai karena berima dengan “wibu”.
+Menurut cerita Dimas, setelah Bayu pergi, obrolan di meja belum langsung selesai. Salah satu rekan mereka mengeluh aroma bawang putih masih tertinggal. Rekan yang lain menyinggung meme lama tentang “wibu bau bawang”, lelucon internet yang menyindir penggemar anime seolah-olah mereka jarang mandi. Kata “bawang” dipakai karena berima dengan “wibu”.
 
 Seseorang lalu teringat tulisan di lanyard Bayu.
 
@@ -30,8 +30,8 @@ Mereka tertawa sebentar. Lelucon itu terdengar ringan karena Bayu sudah tidak ad
 
 Tidak ada satu orang yang bisa disebut sebagai pencetusnya. Julukan itu terbentuk dari beberapa potongan percakapan, bukan dari sebuah keputusan.
 
-Menurut cerita Dimas, ia tidak ikut menambahkan lelucon itu. Ia meminta rekan-rekan mereka agar tidak menyebut julukan tersebut langsung kepada Bayu. Namun, celetukan itu telanjur menyebar melalui grup WhatsApp **Ngopi Lantai 12**.
+Dimas tidak ikut menambahkan lelucon itu. Ia meminta rekan-rekan mereka agar tidak menyebut julukan tersebut langsung kepada Bayu. Namun, celetukan itu telanjur menyebar melalui grup WhatsApp **Ngopi Lantai 12**.
 
 Pada awal Desember, Dimas mendengar julukan itu lagi. Ia tahu Bayu akan malu jika mendengarnya, jadi ia memilih diam. Ia bahkan sempat mengajukan permintaan kepada bagian IT untuk mengganti alias email Bayu. Permintaan itu ditolak karena sistem lama masih digunakan dan baru akan diganti pada Juli.
 
-Bayu baru mengetahui tindakan Dimas tersebut setelah mereka membicarakannya kemudian. Pada malam ramen itu, ia pulang tanpa tahu bahwa lanyard dan aroma bawang putih di kemejanya telah disatukan menjadi julukan yang akan mengikutinya ke kantor.
+Semua itu baru diketahui Bayu ketika Dimas akhirnya menceritakannya. Pada malam ramen tersebut, Bayu pulang dengan satu masalah kecil: bau bawang yang menempel di kemejanya. Ia belum tahu masalah kecil itu akan mendapat nama yang jauh lebih sulit dihilangkan.
