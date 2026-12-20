@@ -1,8 +1,6 @@
 **Bab 3: Bau Bawang**
 
-Beberapa hari setelah gathering, Bayu makan ramen bersama Dimas dan beberapa rekan kantor. Dari malam itu, Bayu mengingat kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
-
-Bagian lain baru ia ketahui belakangan, setelah Dimas menceritakan apa yang terjadi ketika Bayu tidak memperhatikan meja mereka.
+Malam makan ramen itu baru benar-benar punya arti setelah Dimas menceritakan bagian yang tidak Bayu lihat. Saat kejadian, Bayu hanya mengingat makan malam beberapa hari setelah gathering, kuah yang terlalu panas, kemeja yang menyerap aroma bawang putih, dan perjalanan pulang yang membuatnya ingin segera mandi.
 
 Malam itu, mereka memilih kedai ramen tidak jauh dari kantor. Tempatnya kecil, dengan meja kayu yang berdekatan dan dapur terbuka di belakang kasir. Uap dari panci kuah membuat kaca depan sedikit berembun. Bayu duduk berhadapan dengan Dimas, sementara dua rekan dari bagian lain mengisi kursi di sisi meja.
 
@@ -36,12 +34,6 @@ Menurut cerita Dimas, ia sudah mendengar julukan itu lagi pada awal Desember. Ia
 
 Bayu baru memahami semua bagian itu setelah Dimas menceritakannya kemudian. Saat malam ramen berlangsung, ia pulang dengan kemeja berbau bawang putih dan tidak tahu bahwa dua hal yang tampaknya sepele telah disatukan menjadi sesuatu yang akan mengikutinya ke kantor.
 
-Beberapa hari kemudian, julukan itu mulai muncul di percakapan grup WhatsApp kantor.
+Setelah itu, celetukan tersebut menyebar melalui grup WhatsApp **Ngopi Lantai 12**. Bayu tidak tahu kapan tepatnya nama itu mulai digunakan orang-orang di luar meja makan. Ia juga tidak tahu bahwa Dimas telah berusaha mengganti alias emailnya, meski permintaan itu ditolak karena sistem lama belum akan diganti sampai Juli.
 
-Bayu tidak berada di sana ketika pertama kali dibicarakan.
-
-Namun, pada suatu Senin pagi di bulan Januari, ia mendengarnya sendiri dari dua orang di dalam lift.
-
-“Wibu Bau Batang, ya?”
-
-Dan baru saat itulah ia sadar bahwa orang-orang punya sebutan lain untuk dirinya.
+Saat makan ramen, Bayu pulang dengan kemeja berbau bawang putih. Ia tidak tahu bahwa tulisan pada lanyard dan aroma yang tertinggal di bajunya baru saja disatukan menjadi julukan yang kelak akan ia dengar di kantor.
